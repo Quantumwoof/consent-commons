@@ -40,7 +40,7 @@ SRHIN already runs AI mental-health tools (its BraveHeart WhatsApp companion and
   ```bash
   git clone https://github.com/Quantumwoof/consent-commons && cd consent-commons
   npm start            # builds dist/ and serves http://localhost:5173
-  npm install && npm test   # 66 tests (Ajv is the only dev dependency, for schema tests)
+  npm install && npm test   # 74 tests (Ajv is the only dev dependency, for schema tests)
   ```
 - **Audit a ledger from the command line:**
   ```bash
@@ -154,7 +154,7 @@ src/i18n/       en, pcm (Pidgin), yo (Yorùbá) strings; notice fingerprints; co
 web/            static demo: launch screen + role home screens (community, researcher, panel), chat, review dashboard, release summary, USSD simulation, ledger explorer (no framework, no build step beyond copying)
 schema/         JSON Schemas (generated from src/core/vocab.js; tests fail if they drift)
 bin/commons.js  CLI: seed, verify, verify-receipt, check, tamper-demo, validate
-tests/          66 tests (node:test)
+tests/          74 tests (node:test)
 docs/           EXPLAINER, SCHEMA, THREAT_MODEL, TRANSLATION_REVIEW, USER_TESTING_KIT (draft)
 ```
 
