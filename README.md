@@ -8,7 +8,7 @@ Portable consent terms · a plain-language consent chat in Nigerian Pidgin, Yor�
 > [!IMPORTANT]
 > **Synthetic data only.** Every person, organisation, reviewer and record in this repository and demo is made up. There is no real health data anywhere in this project.
 > **Independent prototype.** Built by Joshua Jubelo in response to a brief published by the Slum & Rural Health Initiative (SRHIN) in the Mozilla Foundation 2027–2028 Fellowship call. It is **not** an SRHIN product or tool, and it is not endorsed by SRHIN or Mozilla.
-> **Not yet tested with people.** The Pidgin and Yorùbá text is an **unreviewed draft** and must be reviewed by native speakers, and co-designed with young people, people with lived experience and community health workers, before any real use.
+> **Not yet tested with people.** The Nigerian Pidgin wording was **reviewed by the author, Joshua Jubelo**; the Yorùbá text is an **unreviewed draft**. Both still need a wider community review, and must be co-designed with young people, people with lived experience and community health workers, before any real use.
 
 ---
 
@@ -127,7 +127,7 @@ Full version: [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md).
 Honest list. Most are the reason the 12-month fellowship exists.
 
 - **No real-world testing yet.** No real participants, reviewers or researchers have used this. There are no user numbers.
-- **Draft translations.** Pidgin and Yorùbá were drafted without native-speaker review. Hausa isn't there yet. See [docs/TRANSLATION_REVIEW.md](docs/TRANSLATION_REVIEW.md).
+- **Translations.** The author, Joshua Jubelo, reviewed the Nigerian Pidgin wording (December 2026). Yorùbá is still an unreviewed draft. Hausa isn't there yet. See [docs/TRANSLATION_REVIEW.md](docs/TRANSLATION_REVIEW.md).
 - **Demo identity and keys.** You can act as any panel seat, and the signing key lives in your browser. A real deployment needs per-reviewer sign-in, keys on reviewers' own devices, and key rotation.
 - **One ledger in one place.** A real commons needs replicated copies held by independent parties and a regularly published head hash.
 - **Fixed rules.** The governance rules (panel seats, quorum, k-minimum) are set in the ledger's first entry and can't yet be changed. Changing them should itself be a community vote recorded in the ledger. That's planned, not built.
@@ -141,7 +141,7 @@ Honest list. Most are the reason the 12-month fellowship exists.
 
 A starting point only. In the Embedded track, the project is co-defined with the host after selection.
 
-1. **Months 1–3, co-design.** Workshops with young people, people with lived experience and community health workers to rewrite the consent conversation, the vocabulary and the panel rules in their words. Native-speaker review and back-translation of Pidgin and Yorùbá; add Hausa. Independent ethics and legal review.
+1. **Months 1–3, co-design.** Workshops with young people, people with lived experience and community health workers to rewrite the consent conversation, the vocabulary and the panel rules in their words. Native-speaker review of Yorùbá and back-translation, plus a wider community check of the Pidgin; add Hausa. Independent ethics and legal review.
 2. **Months 4–6, fit the real channels.** Offline-first consent on low-cost Android for facilitator-led sessions (sync the ledger when back online), WhatsApp delivery of the same flow, voice prompts for low literacy, and a human-verified recovery path for lost codes.
 3. **Months 7–9, pilot the panel.** Real panel seats with their own sign-in and keys, replicated ledger copies held by more than one party, a published head hash, and benefit-sharing tracking on a first real (non-sensitive or consented) data request.
 4. **Months 10–12, make it reusable.** Publish the consent vocabulary and schemas as an open specification other African data commons can adopt; documentation, an evaluation of what people understood and trusted, and a hand-over plan so the community, not one developer, maintains it.

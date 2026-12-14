@@ -20,9 +20,11 @@ test('every vocabulary code has a label in every language', () => {
     ...Object.keys(BENEFITS).map((k) => 'ben_' + k), ...Object.keys(DEIDENTIFICATION).map((k) => 'deid_' + k), ...Object.keys(DURATIONS_DAYS).map((k) => 'dur_' + k)];
   for (const loc of Object.values(LOCALES)) for (const k of need) assert.ok(loc.s[k], `${loc.meta.code}.${k}`);
 });
-test('translations are honestly marked as unreviewed drafts', () => {
-  for (const loc of Object.values(LOCALES)) assert.equal(loc.meta.status, 'draft_unreviewed');
-  assert.match(LOCALES.pcm.meta.note, /native/); assert.match(LOCALES.yo.meta.note, /native/);
+test('translations are honestly marked: Pidgin reviewed by the author, English and Yoruba still unreviewed drafts', () => {
+  assert.equal(LOCALES.pcm.meta.status, 'community_reviewed');
+  assert.equal(LOCALES.en.meta.status, 'draft_unreviewed');
+  assert.equal(LOCALES.yo.meta.status, 'draft_unreviewed');
+  assert.match(LOCALES.pcm.meta.note, /Joshua Jubelo/); assert.match(LOCALES.yo.meta.note, /native/);
 });
 test('notice digest identifies the exact wording per language', async () => {
   const [en, pcm, yo] = await Promise.all(['en', 'pcm', 'yo'].map(noticeFor));

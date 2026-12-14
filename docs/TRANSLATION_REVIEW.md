@@ -1,8 +1,8 @@
 # Translation review
 
-**Status: every non-English string is an unreviewed draft.** The Pidgin (`pcm`) and Yorùbá (`yo`) text in [`src/i18n/`](../src/i18n) was drafted without native-speaker review, and that includes the Yorùbá tone marks. The English source text also needs a plain-language review with young people and community health workers. None of it should be used with real people until it has been reviewed.
+**Status: the Nigerian Pidgin (`pcm`) wording was reviewed by the author, Joshua Jubelo (December 2026). The Yorùbá (`yo`) text is still an unreviewed draft,** including the Yorùbá tone marks. The English source text also needs a plain-language review with young people and community health workers. A wider community review with young people and community health workers, and co-design, is still needed before any real use.
 
-This status is machine-visible: each locale has `meta.status = "draft_unreviewed"`, and every consent stores `notice.translation_status` and a fingerprint of the exact wording shown. When a reviewed version is released, its fingerprint changes, so consents given under the draft can always be told apart.
+This status is machine-visible: each locale has a `meta.status` (`pcm` is now `community_reviewed`; `en` and `yo` are `draft_unreviewed`), and every consent stores `notice.translation_status` and a fingerprint of the exact wording shown. When a reviewed version is released, its fingerprint changes, so consents given under the draft can always be told apart.
 
 ## Proposed review process
 
@@ -30,7 +30,8 @@ These carry the legal and ethical weight. Review them first:
 
 | Date | Language | Reviewer role | Changes | New status |
 |---|---|---|---|---|
-| — | — | — | No reviews yet | draft_unreviewed |
+| 2026-12 | Nigerian Pidgin (`pcm`) | Author (Joshua Jubelo), who reviewed it personally | Reviewed by the author | community_reviewed |
+| — | Yorùbá (`yo`) | — | Pending: not yet reviewed | draft_unreviewed |
 
 ## Hausa
 

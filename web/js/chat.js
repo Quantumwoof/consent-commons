@@ -120,15 +120,16 @@ function setLang(l) {
   $('#as-toggle').textContent = u('as_toggle'); $('#as-note').textContent = u('as_note'); $('#us-link').textContent = u('us_link');
   input.placeholder = t('placeholder'); $('#menu-btn').textContent = t('menu_btn');
 }
+const statusLabelFor = (l) => LOCALES[l].meta.status === 'draft_unreviewed' ? u('chat_sys_draft') : u('chat_sys_reviewed');
 // The phone's own picker and the top-bar picker share one setting (web/js/lang.js).
-onLang((l) => { if (l === lang) return; setLang(l); system(`${LOCALES[lang].meta.name} · ${lang === 'en' ? u('chat_sys_source') : u('chat_sys_draft')}`); restart(menu); });
+onLang((l) => { if (l === lang) return; setLang(l); system(`${LOCALES[lang].meta.name} · ${lang === 'en' ? u('chat_sys_source') : statusLabelFor(lang)}`); restart(menu); });
 $('#menu-btn').addEventListener('click', () => restart(menu));
 
 async function chooseLanguage() {
   system('Choose a language · Choose language · Yan èdè');
   const l = await choose([{ value: 'en', label: 'English' }, { value: 'pcm', label: 'Pidgin (Naijá)' }, { value: 'yo', label: 'Yorùbá' }]);
   setLang(l);
-  if (l !== 'en') system(`${LOCALES[l].meta.name} · ${u('chat_sys_draft')}`);
+  if (l !== 'en') system(`${LOCALES[l].meta.name} · ${statusLabelFor(l)}`);
 }
 
 function summaryCard(c) {

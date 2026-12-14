@@ -30,7 +30,7 @@
 | T11 | Someone reads my consent | "Check my consent" needs the private code | The ledger itself holds pseudonymous choices; treat full copies as sensitive |
 | T12 | Forged receipt or manifest | Ed25519 signatures; key declared in GENESIS | **Demo key lives in browser storage.** Needs keys on stewards' devices or hardware, a published key and rotation |
 | T13 | Coerced or uninformed consent | Plain-language chat; "no" stated as safe and checked; comprehension questions from the person's own choices; stops after two misses | Can't detect coercion in the room. Facilitator training and private settings matter |
-| T14 | Misleading translation | Notice fingerprint plus translation status stored in every consent, so affected consents can be found later | Translations are unreviewed drafts: **must** be reviewed before real use |
+| T14 | Misleading translation | Notice fingerprint plus translation status stored in every consent, so affected consents can be found later | The Pidgin was reviewed by the author; the Yorùbá is an unreviewed draft: both **must** get community review before real use |
 | T15 | Script injection or third-party tracking on the demo | No third-party scripts, fonts or analytics; strict Content-Security-Policy (`script-src 'self'`); DOM built with text nodes, not HTML strings | — |
 | T16 | Clock manipulation | Entries must not go backwards in time; replay re-checks rules at each entry's own time | A wrong clock moving forwards isn't detected. Needs trusted time or witnesses for disputes |
 

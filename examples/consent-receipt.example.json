@@ -1,8 +1,8 @@
 {
   "note": "Example only. Real receipts are issued and signed by the chat at the moment of consent.",
-  "terms_digest": "38581d13d5cb31b7f7cee885709639d051c217ab4ce856b15f75d6c1cb8ed073",
+  "terms_digest": "3ca43e4970e7996295771d1b10dc3a054cfae55c448fc26d31b5b64b3f9ec3bf",
   "ledger_entry": {
     "seq": 60,
-    "hash": "b1e037b15c5a6d820189e2a100b27e17dddf94fc5b7593d1ff6b6965f326b4dc"
+    "hash": "42d8fd1961656b08a5cfce682e55e9dcda7b934e53d6f98492a5cfdf6a4035ba"
   }
 }

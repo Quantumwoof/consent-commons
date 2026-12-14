@@ -1,5 +1,5 @@
-// Locales for the consent conversation. EVERY non-English string is an unreviewed draft (see meta.status)
-// and must be reviewed by native speakers before any real use. The status travels into each consent record.
+// Locales for the consent conversation. The Nigerian Pidgin text was reviewed by the author, Joshua Jubelo;
+// the Yorùbá text is still an unreviewed draft (see meta.status). Neither should be used with real people before community review. The status travels into each consent record.
 import { digestOf } from '../core/hash.js';
 import en from './en.js';
 import pcm from './pcm.js';

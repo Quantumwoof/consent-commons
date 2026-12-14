@@ -14,7 +14,7 @@ test('buildTerms: deny by default, pseudonymous, expiring, withdrawable', async 
   assert.match(t.subject_ref, /^p_[0-9a-f]{16}$/);
   assert.equal(t.withdrawal.allowed, true);
   assert.equal(Date.parse(t.expires_at) - Date.parse(t.granted_at), 730 * 86400000);
-  assert.equal(t.notice.translation_status, 'draft_unreviewed');
+  assert.equal(t.notice.translation_status, 'community_reviewed'); // default test language is pcm, reviewed by the author
 });
 test('validateTerms catches meaning errors, not just shape', async () => {
   const t = await make();

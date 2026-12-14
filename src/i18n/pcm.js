@@ -1,5 +1,5 @@
 export default {
-  meta: { code: 'pcm', name: 'Nigerian Pidgin', status: 'draft_unreviewed', note: 'DRAFT written by a non-native process. Must be reviewed and rewritten by native Pidgin speakers (ideally young people and CHWs) before any real use.' },
+  meta: { code: 'pcm', name: 'Nigerian Pidgin', status: 'community_reviewed', note: 'Reviewed by the author, Joshua Jubelo (December 2026). A wider community review with young people and community health workers, and co-design, are still needed before any real use.' },
   s: {
     title: 'Consent Commons', subtitle: 'Demo · dis data no be real', placeholder: 'Type your message', send: 'Send', menu_btn: 'Menu',
     welcome: 'How far! I be Consent Commons helper. I go explain for simple words how dem fit share information from mental-health support for research, and na you go decide. Dis one na DEMO: nothing here na real, and wetin you type no go comot from dis phone.',

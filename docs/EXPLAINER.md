@@ -78,7 +78,7 @@ A wrong answer shows the explanation and asks again. Two misses on the same ques
 **WhatsApp habits.** You can reply with option numbers ("1", "2") and type MENU, START or WITHDRAW (also COMOT in Pidgin).
 
 **Likely questions**
-- *"Are the translations good?"* "They're drafts, and they're marked as unreviewed everywhere: on screen, in the code, and inside every consent record. The first step of the fellowship is review with native speakers and the community." **Don't** claim they're verified.
+- *"Are the translations good?"* "The author, Joshua Jubelo, reviewed the Pidgin. The Yorùbá is still an unreviewed draft. Each translation's status is shown on screen, in the code, and inside every consent record. The first step of the fellowship is a wider review with native speakers and the community." **Don't** claim they're verified.
 - *"What about people who can't read?"* "Text isn't enough. The roadmap has voice prompts and facilitator-led consent on an offline Android phone, which matches how SRHIN's facilitators already work."
 - *"Is this actually WhatsApp?"* "No. It's a web demo that looks and works like WhatsApp, so it's familiar. Connecting to real WhatsApp would need the WhatsApp Business API, and that's on the roadmap."
 
@@ -159,7 +159,7 @@ The Tamper lab on the Ledger page shows all three attacks (edit, delete, rewrite
 Say:
 - "Working prototype, open source, on synthetic data."
 - "74 automated tests, including tamper-detection tests."
-- "Translations are drafts awaiting native-speaker review."
+- "The author reviewed the Pidgin; the Yorùbá is a draft awaiting native-speaker review."
 - "Designed for SRHIN's published brief; not an SRHIN tool."
 
 Don't say:

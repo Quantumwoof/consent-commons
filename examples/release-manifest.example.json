@@ -19,7 +19,7 @@
     "request_digest": "00b1f368edd1a5c6f60974f7179a7623e47b6c869b000e0137e1548099498877"
   },
   "approval": {
-    "decision_entry": "64018c0474afce2c7c193b173374ed02ee19eedb7c5411345300cfa518f36ec5",
+    "decision_entry": "1f55d2bf9b3d86ffc558542a6878c3b76d140542ede70ced38d60523d51803a9",
     "tally": {
       "outcome": "approved",
       "approvals": 3,
@@ -30,9 +30,9 @@
       "seats": 5
     },
     "vote_entries": [
-      "43212f4b38ac0b299d00f301560420442a22a00bfd0a8cb1c8fc4a5ab431b339",
-      "9f4e8a85341ffd89119a5422565744e2717ecb9b740af8ee93d1c87bca244196",
-      "95941ab5a8654a6f0bb886743f7ec2f5131064261aa408b6af475710f4d98eaf"
+      "c006587ef89d272ced1593af3bd8ab562409905369c69fe86fa8480aa9ed541e",
+      "976cff03ee527644c79c9c51754de10fe616b88be12994846232490426ef09f0",
+      "c77752767f095fccdd2f443921ea12c0ede077b3326efc48496164dd06513e3f"
     ]
   },
   "terms": {
@@ -106,7 +106,7 @@
     },
     {
       "record_id": "r_088f735735b620a4",
-      "terms_digest": "2548f409334cd88ef0aacd59e3ffeb578c2edd6231acae3234f8a1ecc4b2de04"
+      "terms_digest": "f8cdf93b9af262f81844cbc1750257bef7e233c42a7dcdc59875d25e786e4dd7"
     },
     {
       "record_id": "r_0f29e36b23a3e082",
@@ -114,7 +114,7 @@
     },
     {
       "record_id": "r_1eeafe69f3ccfc02",
-      "terms_digest": "e132e8f7f903c3e78aa5f39604947e6f3c7eb36b6a8f13e4ec5dae9f2d24c83a"
+      "terms_digest": "dd5516bcbe3a5264509660bc2e387ddbd02b6559ee769969cdcda2d41ab0528c"
     },
     {
       "record_id": "r_41a1448ae2c70b99",
@@ -126,7 +126,7 @@
     },
     {
       "record_id": "r_6a593418a9dd1882",
-      "terms_digest": "77a008e00363ae9e978bc371da76d364d2a61d426bc894e33251f1d583aca501"
+      "terms_digest": "4799af9adf929847533018c6c5e50658aa4947b491cd83cca00d8b6a5ac947e8"
     },
     {
       "record_id": "r_7619172a133d6f58",
@@ -134,7 +134,7 @@
     },
     {
       "record_id": "r_7bacedd6ecbfa01d",
-      "terms_digest": "4dab4a3b1a744fc545508f7da17108a15f257c4c465a30ae35b976e230b770c4"
+      "terms_digest": "9c4dcb715dacc08b68de046cb6e68be751513134cc253b7794fe0ba4546f72f4"
     },
     {
       "record_id": "r_97a9ffc9c36e0ba8",
@@ -142,11 +142,11 @@
     },
     {
       "record_id": "r_a891c0e3b28af987",
-      "terms_digest": "f969c92cdedcc0b6db91fa464ec0b137771ce9fd7306f330be46b44d39d47bfa"
+      "terms_digest": "7520e6cd4fd43d55a296712190520743cf2e97aa8ad88cf4f527e74e9c9133c9"
     },
     {
       "record_id": "r_b03e97d161846a89",
-      "terms_digest": "96adf03d121168d09cb33aab24a6fc6e6c700727f8816edd6642101e668f19fd"
+      "terms_digest": "fe5ed1cd4618a2ca3668413cc254774cd022cd00ba05b6a308ea914724e3ea07"
     },
     {
       "record_id": "r_bfa342fc7121da27",
@@ -154,7 +154,7 @@
     },
     {
       "record_id": "r_c60e2747cb329e79",
-      "terms_digest": "714786492036fdef6b53321e070ffdc51fd805732701449617164e2f33c5d04a"
+      "terms_digest": "9f605a6aa6b86a14e89e748ea01b7886cc0e08a7400ad49d0d5c930d6a43c63c"
     },
     {
       "record_id": "r_c7266072b6efb110",
@@ -171,16 +171,16 @@
   ],
   "record_count": 17,
   "dataset_digest": "735b271e0bbfd8283bd7c7e7488059312913c272b14af4674ab36743ff77247e",
-  "ledger_head_before_release": "64018c0474afce2c7c193b173374ed02ee19eedb7c5411345300cfa518f36ec5",
+  "ledger_head_before_release": "1f55d2bf9b3d86ffc558542a6878c3b76d140542ede70ced38d60523d51803a9",
   "synthetic": true,
   "signature": {
     "alg": "Ed25519",
-    "key_id": "c02a3642802fd813",
+    "key_id": "50b12d5d65a289c8",
     "public_key": {
       "kty": "OKP",
       "crv": "Ed25519",
-      "x": "4XdjjoMrRyGJwUJScvyt7bUm42evC4YrOXABhpnNSBI"
+      "x": "KAu4A_HKoHWRUAp_LtSllMt62n8LzeC_kbRm6ypSJdI"
     },
-    "value": "5h7ZR8CgjnaFE9glPyH1O6XX6C7u6jmCWU1EVJZpBRPxaeR2k_VenzE_NDIakPSNl40ZJW6tYnJ6njzJUzEaBQ"
+    "value": "dUGxKjqmrCN2QeGTsmgO-3KmEyzbJyRIir9ovZnUX70ED3HCMr6N8j1ktHvSZkbnq9ixCzaBvqw29QTFkInUBQ"
   }
 }
